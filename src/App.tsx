@@ -279,7 +279,7 @@ export function App() {
         <div className="flex flex-wrap items-center gap-3">
           <span className="flex items-center gap-2 text-sm font-black tracking-wide text-[#B45309]">
             <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#FEF3C7] text-base">⚖️</span>
-            Phiên Tòa Hỗn Loạn · Xử Án Livestream
+            Phiên Tòa Hỗn Loạn · Zuongg
           </span>
 
           <div className="flex items-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">

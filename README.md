@@ -1,5 +1,7 @@
 # Phiên Tòa Hỗn Loạn - Xử Án Livestream
 
+> Bản quyền © 2026 **Zuongg**
+
 Game tương tác tấu hài cho buổi TikTok LIVE. Phòng live biến thành một phiên tòa vui nhộn ban ngày rực rỡ, nơi người xem tự ứng cử (hoặc bị hệ thống bốc ngẫu nhiên) lên ngồi ghế Bị Cáo với một "tội danh" hài hước do game tự ghép. Cả phòng live đóng vai bồi thẩm đoàn, gõ comment để chia làm 2 phe: Phe Thiên Thần (1 = Vô Tội) và Phe Ác Quỷ (2 = Có Tội), cùng nhau kéo Cán Cân Công Lý nghiêng về phía mình. Khi người xem thả quà, các nhân vật đặc biệt như Luật Sư Gà Mờ, Nhân Chứng Bí Ẩn hay Bao Thanh Thiên sẽ giáng thế lật ngược thế cờ, kèm giọng Thẩm Phán MC (Edge TTS) đọc tội danh và tuyên án cực gắt.
 
 Giao diện tỷ lệ dọc 864x1536 chuẩn khung hình điện thoại theo phong cách Tông Sáng (Light Theme) tươi tắn, hiển thị bục Thẩm Phán gỗ vàng ấm áp, ghế Bị Cáo gắn avatar người chơi, Cán Cân Công Lý nghiêng theo thời gian thực, khán đài bồi thẩm đoàn 2 bên đầy ắp avatar người xem và hiệu ứng tuyên án (đội vương miện thiên thần nếu Vô Tội, hoặc bị búa đồ chơi gõ đầu / bắn đại bác bay màu nếu Có Tội). Gõ lệnh viết thường, viết hoa hay có khoảng trắng thừa (len, 1, 2, votoi, cotoi, bao) đều nhận chính xác.

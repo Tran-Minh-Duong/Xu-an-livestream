@@ -2,6 +2,8 @@
   "name": "phien-toa-hon-loan",
   "private": true,
   "version": "1.0.0",
+  "author": "Zuongg",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "tsx server/index.ts",

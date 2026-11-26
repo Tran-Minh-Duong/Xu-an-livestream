@@ -259,8 +259,8 @@ export function CourtStageView({
                     }`}
                   />
                   {liveStatus.isConnected
-                    ? `Đang LIVE @${liveStatus.username} · ${liveStatus.viewerCount} người xem`
-                    : `Tòa Án Trực Tuyến · ${channelName}`}
+                    ? `Đang LIVE @${liveStatus.username} · ${liveStatus.viewerCount} người xem · © Zuongg`
+                    : `Tòa Án Trực Tuyến · ${channelName} · © Zuongg`}
                 </div>
               </div>
             </div>

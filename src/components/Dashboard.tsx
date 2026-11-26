@@ -973,6 +973,10 @@ export function Dashboard({
           </div>
         )}
       </div>
+
+      <footer className="mx-auto mt-6 max-w-6xl border-t border-[#E2E8F0] pt-4 text-center text-xs font-semibold text-[#64748B]">
+        Bản quyền © 2026 <b className="text-[#B45309]">Zuongg</b> · Phiên Tòa Hỗn Loạn - Xử Án Livestream
+      </footer>
     </div>
   );
 }
